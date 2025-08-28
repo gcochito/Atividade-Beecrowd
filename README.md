@@ -57,7 +57,7 @@ FROM
 ```
 
 ## Atividade 2618 - Produtos Importados
-<img width="722" height="176" alt="image (5)" src="https://github.com/user-attachments/assets/dcbe4f58-568f-4b83-ab44-59efbe487a23" />
+<img width="1090" height="305" alt="image (5)" src="https://github.com/user-attachments/assets/dcbe4f58-568f-4b83-ab44-59efbe487a23" />
 
 ``` sql
 SELECT 
@@ -72,7 +72,7 @@ WHERE pr.name = 'Sansul SA'
 ```
 
 ## Atividade 2608 - Maior e Menor Preço
-<img width="539" height="152" alt="image (6)" src="https://github.com/user-attachments/assets/92c0032a-a927-4973-ba99-80110d38895b" />
+<img width="1090" height="305" alt="image (6)" src="https://github.com/user-attachments/assets/92c0032a-a927-4973-ba99-80110d38895b" />
 
 ``` sql
 SELECT 
@@ -83,7 +83,7 @@ FROM
 ```
 
 ## Atividade 2615 - Expandindo o Negocio
-<img width="706" height="166" alt="image (7)" src="https://github.com/user-attachments/assets/59b733cf-dba3-4871-bd54-1453d3dc3708" />
+<img width="1090" height="305" alt="image (7)" src="https://github.com/user-attachments/assets/59b733cf-dba3-4871-bd54-1453d3dc3708" />
 
 ``` sql
 SELECT 
@@ -93,7 +93,7 @@ FROM
 ```
 
 ## Atividade 2617 - Fornecedor Ajax SA
-<img width="707" height="199" alt="image (8)" src="https://github.com/user-attachments/assets/13bc1598-59aa-420d-ad42-0b477f4fce7c" />
+<img width="1090" height="305" alt="image (8)" src="https://github.com/user-attachments/assets/13bc1598-59aa-420d-ad42-0b477f4fce7c" />
 
 ``` sql
 SELECT 
@@ -105,7 +105,7 @@ WHERE pr.name = 'Ajax SA'
 ```
 
 ## Atividade 2613 - Filmes em Promoção
-<img width="712" height="169" alt="image (9)" src="https://github.com/user-attachments/assets/8f6022a5-b19d-4862-8164-7470f6c32ca9" />
+<img width="1090" height="305" alt="image (9)" src="https://github.com/user-attachments/assets/8f6022a5-b19d-4862-8164-7470f6c32ca9" />
 
 ``` sql
 SELECT 
